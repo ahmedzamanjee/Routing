@@ -4,6 +4,46 @@
 
 }
 
+
 .login{
-    background-color: grey;
+  background:#154D71;
+}
+.parentmost2 {
+  display: flex;
+  flex-wrap: wrap;      
+  gap: 20px;             
+  justify-content: center; 
+  padding: 20px;
+}
+
+.user-card {
+  flex: 1 1 300px;      
+  max-width: 300px;
+  border: 1px solid #555;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+background: #1C6EA4;
+}
+
+.user-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.user-card img {
+  width: 70%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+h2{
+  font-family: sans-serif;
+  font-weight: bolder;
+  text-align: center;
+}
+
+.img{
+  align-items: center;
 }
